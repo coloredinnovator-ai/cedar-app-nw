@@ -1,0 +1,22 @@
+{
+  "name": "cedar-app-nw",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "firebase": "^9.0.0",
+    "framer-motion": "^5.0.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.0",
+    "@types/node": "^16.0.0",
+    "typescript": "^4.0.0"
+  }
+}
